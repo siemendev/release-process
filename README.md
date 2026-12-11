@@ -134,8 +134,8 @@ project files and the instructions in `AGENTS.md`.
 ## Layout
 
 ```
-skills/debrief/    skills/release/    skills/follow-up/    skills/announce/
-templates/         RELEASING.md, entry.md (one debrief file), agents-section.md
+skills/debrief/    skills/release/    skills/follow-up/    skills/announce/   (debrief/entry.md: one debrief file)
+templates/         RELEASING.md, agents-section.md
 ONBOARDING.md      what the onboarding prompt points at
 UNINSTALL.md       what the uninstall prompt points at
 ```

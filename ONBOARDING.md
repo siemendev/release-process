@@ -96,7 +96,7 @@ already know. Cover:
   warnings are the valuable part.
 - **The releases directory** with an empty `next/` (holding a `.gitkeep`, so it exists). Entries
   from an existing worksheet move into `next/`, one file per theme in the shape of
-  `templates/entry.md` (`bump:` and `covers:` filled in as far as the old entry tells), and the
+  `skills/debrief/entry.md` (`bump:` and `covers:` filled in as far as the old entry tells), and the
   worksheet is deleted.
 - **Past releases**: each archived worksheet or release file becomes `<releases>/<name>/RELEASE.md`,
   unchanged in content, with frontmatter — `status: closed` when every box is ticked, `status: open`

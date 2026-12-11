@@ -57,8 +57,7 @@ update, companion changes, version bumps a template needs). Those rules are part
 this project — follow them where the steps below say "the project's debrief rules".
 
 If `RELEASING.md` does not exist, the project is not on this process yet. Say so and offer the
-onboarding: `ONBOARDING.md` in the repository this skill is linked from (two directories above this
-file). Do not improvise the files.
+onboarding: `ONBOARDING.md` of the release-process repository (https://github.com/siemendev/release-process/blob/main/ONBOARDING.md). Do not improvise the files.
 
 ## 1. Establish what "your change" is
 
@@ -131,8 +130,7 @@ The release agent is working that directory. Rules, so you never collide with it
 
 ## 3. Start the file
 
-Take the shape of `templates/entry.md` from the repository this skill is linked from (two
-directories above this file): frontmatter, a `# <theme>` title with one sentence on what the change
+Take the shape of `entry.md` beside this file: frontmatter, a `# <theme>` title with one sentence on what the change
 is, the six stages and `## Users notice` with its four sub-sections. Keep every heading, even
 empty ones — the release reads them by name. Create `<releases>/next/` if it does not exist (a
 release just emptied it).

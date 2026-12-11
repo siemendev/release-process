@@ -61,8 +61,8 @@ and **the test surfaces**, **the release notes** (optional — no section, no no
 announcement channel. Where this skill says "the shipping
 procedure", it means that section — follow it step by step, including its gates.
 
-If `RELEASING.md` is missing, stop and offer the onboarding: `ONBOARDING.md` in the repository this
-skill is linked from (two directories above this file).
+If `RELEASING.md` is missing, stop and offer the onboarding: `ONBOARDING.md` of the release-process
+repository (https://github.com/siemendev/release-process/blob/main/ONBOARDING.md).
 
 ## 0. Establish where you stand
 
